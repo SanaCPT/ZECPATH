@@ -1,0 +1,127 @@
+2026-08-24 07:33:16,534 | INFO | django.utils.autoreload | Watching for file changes with StatReloader
+2026-08-24 07:36:03,115 | WARNING | django.server | "GET / HTTP/1.1" 404 3733
+2026-08-24 07:36:03,659 | WARNING | django.server | "GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 3847
+2026-08-24 07:36:03,660 | WARNING | django.server | "GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 3847
+2026-08-24 07:36:03,670 | WARNING | django.server | "GET /favicon.ico HTTP/1.1" 404 3784
+2026-08-24 07:36:03,670 | WARNING | django.server | "GET /apple-touch-icon.png HTTP/1.1" 404 3811
+2026-08-24 07:36:03,677 | WARNING | django.server | "GET /favicon.ico HTTP/1.1" 404 3784
+2026-08-24 07:36:03,724 | WARNING | django.server | "GET /apple-touch-icon.png HTTP/1.1" 404 3811
+2026-08-24 07:36:03,774 | WARNING | django.server | "GET /favicon.ico HTTP/1.1" 404 3784
+2026-08-24 08:36:31,450 | INFO | zecpath | TEST: ZECPATH application logging is working
+2026-08-24 08:39:35,147 | INFO | django.utils.autoreload | Watching for file changes with StatReloader
+2026-08-24 08:46:39,348 | WARNING | django.server | "POST /api/accounts/login/ HTTP/1.1" 400 78
+2026-08-24 08:47:41,591 | WARNING | django.server | "GET / HTTP/1.1" 404 3733
+2026-08-24 08:47:41,920 | WARNING | django.server | "GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 3847
+2026-08-24 08:47:41,925 | WARNING | django.server | "GET /apple-touch-icon.png HTTP/1.1" 404 3811
+2026-08-24 08:47:41,928 | WARNING | django.server | "GET /favicon.ico HTTP/1.1" 404 3784
+2026-08-24 08:47:46,029 | WARNING | django.server | "GET / HTTP/1.1" 404 3733
+2026-08-24 08:47:46,315 | INFO | django.server | "GET /admin/accounts/user/ HTTP/1.1" 200 34722
+2026-08-24 08:47:46,332 | INFO | django.server | "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+2026-08-24 08:47:46,336 | INFO | django.server | "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2026-08-24 08:47:46,336 | INFO | django.server | "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+2026-08-24 08:47:46,337 | INFO | django.server | "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+2026-08-24 08:47:46,338 | INFO | django.server | "GET /static/admin/css/changelists.css HTTP/1.1" 304 0
+2026-08-24 08:47:46,339 | INFO | django.server | "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+2026-08-24 08:47:46,340 | INFO | django.server | "GET /static/admin/js/core.js HTTP/1.1" 304 0
+2026-08-24 08:47:46,340 | INFO | django.server | "GET /static/admin/css/base.css HTTP/1.1" 200 23100
+2026-08-24 08:47:46,340 | INFO | django.server | "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+2026-08-24 08:47:46,340 | INFO | django.server | "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+2026-08-24 08:47:46,341 | INFO | django.server | "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 304 0
+2026-08-24 08:47:46,342 | INFO | django.server | "GET /static/admin/js/filters.js HTTP/1.1" 304 0
+2026-08-24 08:47:46,342 | INFO | django.server | "GET /static/admin/js/actions.js HTTP/1.1" 304 0
+2026-08-24 08:47:46,342 | INFO | django.server | "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+2026-08-24 08:47:46,343 | INFO | django.server | "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+2026-08-24 08:47:46,343 | INFO | django.server | "GET /static/admin/img/search.svg HTTP/1.1" 304 0
+2026-08-24 08:47:46,343 | INFO | django.server | "GET /static/admin/img/icon-yes.svg HTTP/1.1" 304 0
+2026-08-24 08:47:46,343 | INFO | django.server | "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 304 0
+2026-08-24 08:47:46,345 | INFO | django.server | "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+2026-08-24 08:47:46,345 | INFO | django.server | "GET /static/admin/img/icon-no.svg HTTP/1.1" 200 645
+2026-08-24 08:47:46,374 | INFO | django.server | "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 304 0
+2026-08-24 08:47:46,374 | INFO | django.server | "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 304 0
+2026-08-24 08:47:46,374 | INFO | django.server | "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 593
+2026-08-24 08:47:46,376 | INFO | django.server | "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1761
+2026-08-24 08:47:47,216 | INFO | django.server | "GET /admin/ HTTP/1.1" 200 18177
+2026-08-24 08:47:47,241 | INFO | django.server | "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+2026-08-24 08:47:47,255 | INFO | django.server | "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+2026-08-24 08:47:47,256 | INFO | django.server | "GET /static/admin/img/icon-deletelink.svg HTTP/1.1" 200 689
+2026-08-24 08:48:38,353 | INFO | django.server | "GET /admin/accounts/user/ HTTP/1.1" 200 34722
+2026-08-24 08:48:38,368 | INFO | django.server | "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2026-08-24 08:48:43,580 | INFO | django.server | "GET /admin/accounts/user/7/change/ HTTP/1.1" 200 36027
+2026-08-24 08:48:43,956 | INFO | django.server | "GET /static/admin/css/forms.css HTTP/1.1" 200 8831
+2026-08-24 08:48:43,964 | INFO | django.server | "GET /static/admin/js/admin/DateTimeShortcuts.js HTTP/1.1" 304 0
+2026-08-24 08:48:43,968 | INFO | django.server | "GET /static/admin/js/calendar.js HTTP/1.1" 304 0
+2026-08-24 08:48:43,969 | INFO | django.server | "GET /static/admin/js/change_form.js HTTP/1.1" 304 0
+2026-08-24 08:48:43,970 | INFO | django.server | "GET /static/admin/js/SelectFilter2.js HTTP/1.1" 200 16428
+2026-08-24 08:48:43,970 | INFO | django.server | "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+2026-08-24 08:48:43,971 | INFO | django.server | "GET /static/admin/css/widgets.css HTTP/1.1" 304 0
+2026-08-24 08:48:43,971 | INFO | django.server | "GET /static/admin/js/SelectBox.js HTTP/1.1" 200 4530
+2026-08-24 08:48:43,972 | INFO | django.server | "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2026-08-24 08:48:44,002 | INFO | django.server | "GET /static/admin/img/icon-calendar.svg HTTP/1.1" 304 0
+2026-08-24 08:48:44,002 | INFO | django.server | "GET /static/admin/img/selector-icons.svg HTTP/1.1" 304 0
+2026-08-24 08:48:44,002 | INFO | django.server | "GET /static/admin/img/icon-clock.svg HTTP/1.1" 200 805
+2026-08-24 08:49:14,899 | INFO | django.server | "GET /admin/accounts/user/7/password/ HTTP/1.1" 200 15753
+2026-08-24 08:49:15,250 | INFO | django.server | "GET /static/admin/css/unusable_password_field.css HTTP/1.1" 304 0
+2026-08-24 08:49:31,428 | INFO | django.server | "POST /admin/accounts/user/7/password/ HTTP/1.1" 302 0
+2026-08-24 08:49:31,446 | INFO | django.server | "GET /admin/accounts/user/7/change/ HTTP/1.1" 200 36163
+2026-08-24 08:49:31,456 | INFO | django.server | "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2026-08-24 08:49:31,477 | INFO | django.server | "GET /static/admin/img/icon-yes-dark.svg HTTP/1.1" 304 0
+2026-08-24 08:49:35,459 | INFO | django.server | "POST /admin/accounts/user/7/change/ HTTP/1.1" 302 0
+2026-08-24 08:49:35,486 | INFO | django.server | "GET /admin/accounts/user/ HTTP/1.1" 200 34928
+2026-08-24 08:49:35,496 | INFO | django.server | "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2026-08-24 08:50:49,094 | INFO | django.server | "POST /api/accounts/login/ HTTP/1.1" 200 533
+2026-08-24 08:51:04,395 | WARNING | django.server | "POST /api/accounts/login/ HTTP/1.1" 400 78
+2026-08-24 08:52:07,889 | INFO | django.server | "POST /api/accounts/login/ HTTP/1.1" 200 533
+2026-08-24 08:53:48,918 | ERROR | zecpath | API Error | method=GET | endpoint=/api/applications/analytics/funnel/ | error=You do not have permission to perform this action.
+Traceback (most recent call last):
+  File "/Users/sanababu/PycharmProjects/ZECPATH/venv/lib/python3.13/site-packages/rest_framework/views.py", line 503, in dispatch
+    self.initial(request, *args, **kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sanababu/PycharmProjects/ZECPATH/venv/lib/python3.13/site-packages/rest_framework/views.py", line 421, in initial
+    self.check_permissions(request)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Users/sanababu/PycharmProjects/ZECPATH/venv/lib/python3.13/site-packages/rest_framework/views.py", line 339, in check_permissions
+    self.permission_denied(
+    ~~~~~~~~~~~~~~~~~~~~~~^
+        request,
+        ^^^^^^^^
+        message=getattr(permission, 'message', None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        code=getattr(permission, 'code', None)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/sanababu/PycharmProjects/ZECPATH/venv/lib/python3.13/site-packages/rest_framework/views.py", line 181, in permission_denied
+    raise exceptions.PermissionDenied(detail=message, code=code)
+rest_framework.exceptions.PermissionDenied: You do not have permission to perform this action.
+2026-08-24 08:53:48,923 | WARNING | django.server | "GET /api/applications/analytics/funnel/ HTTP/1.1" 403 135
+2026-08-24 09:20:27,005 | INFO | django.utils.autoreload | /Users/sanababu/PycharmProjects/ZECPATH/config/exceptions.py changed, reloading.
+2026-08-24 09:20:27,467 | INFO | django.utils.autoreload | Watching for file changes with StatReloader
+2026-08-24 09:21:05,079 | INFO | django.utils.autoreload | Watching for file changes with StatReloader
+2026-08-24 09:21:09,951 | WARNING | django.server | "GET /api/applications/analytics/funnel/ HTTP/1.1" 401 244
+2026-08-24 09:21:15,770 | INFO | django.server | "POST /api/accounts/login/ HTTP/1.1" 200 533
+2026-08-24 09:21:30,931 | WARNING | django.server | "GET /api/applications/analytics/funnel/ HTTP/1.1" 403 135
+2026-08-24 09:32:23,749 | ERROR | zecpath | AI API key is not configured
+2026-08-24 09:44:11,501 | ERROR | zecpath | AI API key is not configured
+2026-08-24 10:02:01,325 | ERROR | zecpath | AI API key is not configured
+2026-08-24 11:42:24,473 | INFO | zecpath | AI request started | attempt=1 | model=gpt-4.1-mini
+2026-08-24 11:42:49,860 | WARNING | zecpath | AI API rate limit exceeded | attempt=1 | error=Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-08-24 11:42:49,880 | INFO | zecpath | Retrying after rate limit | next_attempt=2
+2026-08-24 11:42:51,886 | INFO | zecpath | AI request started | attempt=2 | model=gpt-4.1-mini
+2026-08-24 11:43:09,007 | WARNING | zecpath | AI API rate limit exceeded | attempt=2 | error=Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-08-24 11:43:09,012 | INFO | zecpath | Retrying after rate limit | next_attempt=3
+2026-08-24 11:43:11,018 | INFO | zecpath | AI request started | attempt=3 | model=gpt-4.1-mini
+2026-08-24 11:43:30,553 | WARNING | zecpath | AI API rate limit exceeded | attempt=3 | error=Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-08-24 11:43:30,559 | WARNING | zecpath | Returning fallback AI response
+2026-08-24 11:45:08,654 | INFO | zecpath | AI request started | attempt=1 | model=gpt-4.1-mini
+2026-08-24 11:45:27,353 | WARNING | zecpath | AI API rate limit exceeded | attempt=1 | error=Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-08-24 11:45:27,367 | INFO | zecpath | Retrying after rate limit | next_attempt=2
+2026-08-24 11:45:29,373 | INFO | zecpath | AI request started | attempt=2 | model=gpt-4.1-mini
+2026-08-24 11:45:43,349 | INFO | zecpath | AI request started | attempt=1 | model=gpt-4.1-mini
+2026-08-24 11:46:01,348 | WARNING | zecpath | AI API rate limit exceeded | attempt=1 | error=Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-08-24 11:46:01,352 | INFO | zecpath | Retrying after rate limit | next_attempt=2
+2026-08-24 11:46:03,358 | INFO | zecpath | AI request started | attempt=2 | model=gpt-4.1-mini
+2026-08-24 11:46:22,956 | WARNING | zecpath | AI API rate limit exceeded | attempt=2 | error=Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-08-24 11:46:22,960 | INFO | zecpath | Retrying after rate limit | next_attempt=3
+2026-08-24 11:46:24,962 | INFO | zecpath | AI request started | attempt=3 | model=gpt-4.1-mini
+2026-08-24 11:46:44,254 | WARNING | zecpath | AI API rate limit exceeded | attempt=3 | error=Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-08-24 11:46:44,259 | WARNING | zecpath | Returning fallback AI response

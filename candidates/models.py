@@ -1,10 +1,11 @@
 from django.db import models
-from django.contrib.auth.models import User
+from django.conf import settings
+from django.core.validators import FileExtensionValidator
 
 
-class Candidate(models.Model):
+class Candidates(models.Model):
     user = models.OneToOneField(
-        User,
+        settings.AUTH_USER_MODEL,
         on_delete=models.CASCADE,
         related_name="candidate_profile"
     )
@@ -22,6 +23,11 @@ class Candidate(models.Model):
 
     resume = models.FileField(
         upload_to="resumes/",
+        validators=[
+            FileExtensionValidator(
+                allowed_extensions=['pdf', 'doc', 'docx']
+            )
+        ],
         blank=True,
         null=True
     )
@@ -29,6 +35,31 @@ class Candidate(models.Model):
     linkedin = models.URLField(
         blank=True,
         null=True
+    )
+
+    expected_salary = models.DecimalField(
+        max_digits=10,
+        decimal_places=2,
+        default=0
+    )
+
+    city = models.CharField(
+        max_length=100,
+        blank=True
+    )
+
+    country = models.CharField(
+        max_length=100,
+        blank=True
+    )
+
+    is_deleted = models.BooleanField(
+        default=False
+    )
+
+    is_available_for_call = models.BooleanField(
+        default=True,
+        db_index=True
     )
 
     created_at = models.DateTimeField(
@@ -40,4 +71,5 @@ class Candidate(models.Model):
     )
 
     def __str__(self):
-        return self.user.username
+        return self.user.email
+

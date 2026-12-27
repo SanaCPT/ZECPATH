@@ -1,10 +1,10 @@
 from django.db import models
-from django.contrib.auth.models import User
+from django.conf import settings
 
 
 class Employer(models.Model):
     user = models.OneToOneField(
-        User,
+        settings.AUTH_USER_MODEL,
         on_delete=models.CASCADE,
         related_name="employer_profile"
     )
@@ -23,6 +23,24 @@ class Employer(models.Model):
         blank=True
     )
 
+    company_domain = models.CharField(
+        max_length=150,
+        blank=True
+    )
+
+    company_size = models.CharField(
+        max_length=50,
+        blank=True
+    )
+
+    is_verified = models.BooleanField(
+        default=False
+    )
+
+    is_deleted = models.BooleanField(
+        default=False
+    )
+
     description = models.TextField(
         blank=True
     )
@@ -37,3 +55,4 @@ class Employer(models.Model):
 
     def __str__(self):
         return self.company_name
+

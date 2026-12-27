@@ -11,19 +11,38 @@ https://docs.djangoproject.com/en/6.0/ref/settings/
 """
 
 from pathlib import Path
+import os
+from dotenv import load_dotenv
+from datetime import timedelta
+
+# Build paths inside the project
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+# Load environment variables from .env
+load_dotenv(BASE_DIR / ".env")
+
+# OpenAI configuration
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
+
+AI_API_KEY = OPENAI_API_KEY
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
+
+# Load environment variables from .env
+load_dotenv(BASE_DIR / ".env")
+
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/6.0/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-kncd=xfcdf#*48bdoa4=+5dr9(f&lj51(+=qbfdzxu_p32@rjt'
+SECRET_KEY = os.getenv("SECRET_KEY")
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = os.getenv("DEBUG") == "True"
 
 ALLOWED_HOSTS = []
 
@@ -39,13 +58,20 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
 
     'rest_framework',
-
+    "rest_framework_simplejwt",
+    "rest_framework_simplejwt.token_blacklist",
 
     'accounts',
     'employers',
     'candidates',
     'jobs',
     'applications',
+    'django_filters',
+    'interviews',
+    'admin_panel',
+    'resume_parser',
+    'notifications',
+     'audit_logs',
 ]
 
 MIDDLEWARE = [
@@ -79,7 +105,6 @@ WSGI_APPLICATION = 'config.wsgi.application'
 
 
 # Database
-# https://docs.djangoproject.com/en/6.0/ref/settings/#databases
 
 DATABASES = {
     'default': {
@@ -90,7 +115,6 @@ DATABASES = {
 
 
 # Password validation
-# https://docs.djangoproject.com/en/6.0/ref/settings/#auth-password-validators
 
 AUTH_PASSWORD_VALIDATORS = [
     {
@@ -109,7 +133,6 @@ AUTH_PASSWORD_VALIDATORS = [
 
 
 # Internationalization
-# https://docs.djangoproject.com/en/6.0/topics/i18n/
 
 LANGUAGE_CODE = 'en-us'
 
@@ -121,6 +144,203 @@ USE_TZ = True
 
 
 # Static files (CSS, JavaScript, Images)
-# https://docs.djangoproject.com/en/6.0/howto/static-files/
 
 STATIC_URL = 'static/'
+
+# Default primary key field type
+
+# Default primary key field type
+
+DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
+AUTH_USER_MODEL = "accounts.User"
+
+SIMPLE_JWT = {
+    "ACCESS_TOKEN_LIFETIME": timedelta(minutes=15),
+    "REFRESH_TOKEN_LIFETIME": timedelta(days=7),
+    "ROTATE_REFRESH_TOKENS": True,
+    "BLACKLIST_AFTER_ROTATION": True,
+}
+
+REST_FRAMEWORK = {
+    "DEFAULT_AUTHENTICATION_CLASSES": (
+        "rest_framework_simplejwt.authentication.JWTAuthentication",
+    ),
+
+    "EXCEPTION_HANDLER": "config.exceptions.custom_exception_handler",
+
+    "DEFAULT_PAGINATION_CLASS":
+        "rest_framework.pagination.PageNumberPagination",
+
+    "PAGE_SIZE": 5,
+
+    "DEFAULT_FILTER_BACKENDS": [
+        "django_filters.rest_framework.DjangoFilterBackend",
+        "rest_framework.filters.SearchFilter",
+    ],
+}
+
+MEDIA_URL = "/media/"
+MEDIA_ROOT = BASE_DIR / "media"
+
+EMAIL_BACKEND = "django.core.mail.backends.smtp.EmailBackend"
+
+EMAIL_HOST = "smtp.gmail.com"
+
+EMAIL_PORT = 587
+
+EMAIL_USE_TLS = True
+
+EMAIL_HOST_USER = "sanababu0035@gmail.com"
+
+EMAIL_HOST_PASSWORD = "fqvmgdvucyyjzpdn"
+
+DEFAULT_FROM_EMAIL = "ZECPATH Team <sanababu0035@gmail.com>"
+
+CELERY_BROKER_URL = (
+    "redis://127.0.0.1:6379/0"
+)
+
+CELERY_RESULT_BACKEND = (
+    "redis://127.0.0.1:6379/0"
+)
+
+CELERY_ACCEPT_CONTENT = [
+    "json"
+]
+
+CELERY_TASK_SERIALIZER = (
+    "json"
+)
+
+CELERY_RESULT_SERIALIZER = (
+    "json"
+)
+
+CELERY_TIMEZONE = (
+    "Asia/Kolkata"
+)
+CACHES = {
+
+    "default": {
+
+        "BACKEND":
+        "django_redis.cache.RedisCache",
+
+        "LOCATION":
+        "redis://127.0.0.1:6379/1",
+
+        "OPTIONS": {
+
+            "CLIENT_CLASS":
+            "django_redis.client.DefaultClient"
+
+        }
+
+    }
+
+}
+from celery.schedules import crontab
+
+CELERY_BEAT_SCHEDULE = {
+    "scan-interview-reminders-daily": {
+        "task": "notifications.tasks.scan_and_send_interview_reminders",
+        "schedule": crontab(
+            hour=0,
+            minute=0,
+        ),
+    },
+}
+# =========================
+# LOGGING CONFIGURATION
+# =========================
+
+LOG_DIR = BASE_DIR / "logs"
+LOG_DIR.mkdir(exist_ok=True)
+
+LOGGING = {
+    "version": 1,
+    "disable_existing_loggers": False,
+
+    "formatters": {
+        "standard": {
+            "format": (
+                "{asctime} | {levelname} | "
+                "{name} | {message}"
+            ),
+            "style": "{",
+        },
+
+        "verbose": {
+            "format": (
+                "{asctime} | {levelname} | "
+                "{name} | {module} | "
+                "{message}"
+            ),
+            "style": "{",
+        },
+    },
+
+    "handlers": {
+        "console": {
+            "class": "logging.StreamHandler",
+            "formatter": "standard",
+        },
+
+        "application_file": {
+            "class": "logging.FileHandler",
+            "filename": LOG_DIR / "application.log",
+            "formatter": "standard",
+        },
+
+        "error_file": {
+            "class": "logging.FileHandler",
+            "filename": LOG_DIR / "errors.log",
+            "formatter": "verbose",
+        },
+
+        "security_file": {
+            "class": "logging.FileHandler",
+            "filename": LOG_DIR / "security.log",
+            "formatter": "verbose",
+        },
+    },
+
+    "loggers": {
+        "django": {
+            "handlers": [
+                "console",
+                "application_file",
+            ],
+            "level": "INFO",
+            "propagate": False,
+        },
+
+        "django.request": {
+            "handlers": [
+                "console",
+                "error_file",
+            ],
+            "level": "ERROR",
+            "propagate": False,
+        },
+
+        "security": {
+            "handlers": [
+                "console",
+                "security_file",
+            ],
+            "level": "WARNING",
+            "propagate": False,
+        },
+
+        "zecpath": {
+            "handlers": [
+                "console",
+                "application_file",
+            ],
+            "level": "INFO",
+            "propagate": False,
+        },
+    },
+}
